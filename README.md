@@ -1,5 +1,14 @@
 # Tidebound Isles
 
+## Game direction
+
+Where the game is heading, in two versions:
+
+- **[Game Direction](GameDirection/README.md)** is the quick read. Start here.
+- **[Detailed notes](GameDirection/Details.md)** cover what is decided, what is only an idea, and what is still open.
+
+## Play it
+
 Open **Tidebound Isles.rbxlx** in Roblox Studio and press Play. The full terrain, shops, piers, prompts, and 3D scenery are already in the place. Stage.rbxlx is the development copy. Both were identical at handoff. Changes in one copy won't sync to the other.
 
 ## First trip
