@@ -1,3 +1,5 @@
+> Older fishing brief, kept for reference. [OnePress.md](OnePress.md) replaces its catch minigames. The [game direction](GameDirection/Details.md) wins over both.
+
 CASTING AND REELING SYSTEM
 
 Use a traditional cast-and-wait fishing system inspired by Minecraft fishing and Fisch.
@@ -85,7 +87,7 @@ While waiting, the player should be able to:
 - Open a small fishing status panel
 - Cancel the cast by pulling the rod back
 
-Pulling the rod back before a bite must not consume bait or fish inventory space.
+Pulling the rod back before a bite must not use up fish inventory space. Bait is permanent and is never used up.
 
 REELING
 

@@ -1,3 +1,5 @@
+> This is the brief for a finished job, kept as a record. For new work, follow the [game direction](../../GameDirection/Details.md).
+
 You are fixing the existing Tidebound Isles starter island in Roblox Studio.
 
 Use the existing starter island as the source of truth. Preserve the current island layout, huts, rocks, dock, boats, lagoon, ocean, paths, lighting, and overall art direction.

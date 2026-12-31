@@ -1,3 +1,5 @@
+> This is the brief for a finished job, kept as a record. For new work, follow the [game direction](../GameDirection/Details.md).
+
 I researched the interaction loops you referenced and combined the approachable cast/wait/reel structure with the clean feedback and customization-ready architecture you want. Fisch documents the cast, bite, and reel phases, while Hypixel SkyBlock demonstrates how deeper gear systems can be added later without making the basic loop complex. [Fisch fishing guide](https://fisch.wiki/wiki/fishing/), [Hypixel rod parts](https://hypixelskyblock.minecraft.wiki/w/Rod_Parts)
 
 Copy this into Codex:

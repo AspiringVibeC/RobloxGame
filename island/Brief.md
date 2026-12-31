@@ -1,3 +1,5 @@
+> This is the brief for a finished job, kept as a record. For new work, follow the [game direction](../GameDirection/Details.md).
+
 You are building the starter island for a Roblox fishing game called Tidebound Isles.
 
 Use the attached concept image as the strict visual reference:

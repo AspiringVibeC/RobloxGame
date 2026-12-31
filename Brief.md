@@ -1,10 +1,12 @@
+> Updated December 31, 2026 to match the [game direction](GameDirection/Details.md). If the two ever disagree, the game direction wins.
+
 Create an original Roblox fishing game called Tidebound Isles.
 
-This must be a polished, relaxing fishing adventure with strong progression, collectible fish, rod customization, island exploration, and satisfying catch feedback.
+This must be a polished, relaxing fishing adventure with a darker mood, set in an older time without advanced technology. It needs strong progression, collectible fish, player-made builds, ocean exploration, and satisfying catch feedback.
 
-Take high-level inspiration from Fisch, Roblox Fishing Simulator, and Hypixel SkyBlock fishing. Do not copy their names, assets, fish, rods, UI, maps, branding, exact progression, or copyrighted designs.
+Take high-level inspiration from Fisch, Arcane Odyssey, Roblox Fishing Simulator, and Hypixel SkyBlock fishing. Do not copy their names, assets, fish, rods, UI, maps, branding, exact progression, or copyrighted designs.
 
-The game must not include fish combat, sea-creature combat, weapons, fishing damage, player trading, gambling, or pay-to-win gameplay.
+The game must not include fish combat, sea-creature combat, weapons, fishing damage, player trading, an auction house, gambling, or pay-to-win gameplay.
 
 CORE LOOP
 
@@ -15,7 +17,7 @@ The player must be able to:
 3. Complete a short, forgiving catch challenge.
 4. Catch a fish with randomized size, weight, traits, and mutation potential.
 5. Store the fish in a cooler.
-6. Sell fish for Tide Coins or preserve the catch in the bestiary.
+6. Sell fish for Tide Coins, use a special fish or its rare drop, or preserve the catch in the bestiary. Every fish must be worth something.
 7. Earn fishing experience.
 8. Level up.
 9. Buy stronger rods, cooler upgrades, rod parts, boats, and island access.
@@ -23,13 +25,15 @@ The player must be able to:
 
 The game must feel rewarding within the first minute.
 
-Normal catches must be easy. Rare catches can require slightly better timing or movement, but the player should understand the mechanic immediately. A failed catch should be short, readable, and encouraging.
+Normal catches must be easy. Rare catches can require better timing. Legendary catches must feel clearly harder or faster, so the player senses something special is on the line. The player should still understand the mechanic immediately. A failed catch loses that fish and nothing else, and should be short and readable.
 
 Do not create a complicated fishing simulator that requires constant precision.
 
 WORLD DESIGN
 
-Create a cozy, colorful tropical island with polished Roblox visuals.
+Create a dark, moody tropical island in an older time, with weathered wood, dark rock and polished Roblox visuals.
+
+The ocean must rise and fall like a real ocean, including inside the starter cove. Docked boats must float naturally.
 
 The starting island must contain:
 
@@ -78,7 +82,8 @@ Leveling must unlock:
 - New fish
 - New fishing zones
 - New rods
-- Rod-part slots
+- Rod-piece slots
+- Bait
 - Cooler upgrades
 - Boats
 - Deep-water access
@@ -93,12 +98,17 @@ The player must always see:
 - Current rod
 - Equipped hook
 - Equipped sinker
+- Other equipped rod pieces, once they exist
 - Cooler capacity
 - Tide Coins
 - Pearls
 - Bestiary completion
 
 The first 15 minutes must include multiple achievable upgrades.
+
+The ocean is the main progression. Players travel to wilder places as they improve.
+
+The current playable version stops unlocking things at level 12. The long-term plan needs far more levels, with a build-defining "relic" choice at around level 100. "Relic" is a placeholder name.
 
 RODS
 
@@ -128,22 +138,27 @@ Rod effects may include:
 - Faster bite time
 - Increased mutation chance
 - Chance to catch two fish
-- Chance to preserve bait
 - Chance to reveal nearby rare fish
 - Temporary active bonuses
 - Increased deep-water effectiveness
 - Weather-specific bonuses
 
-Every rod must have a clear purpose. Do not make all upgrades simple stat increases.
+Every rod must have a clear purpose and its own personality. Do not make all upgrades simple stat increases.
+
+Players must be able to enchant their rod. A player who invests in a favorite rod should be able to keep using it.
 
 ROD CUSTOMIZATION
 
-The MVP must include two modular rod-part categories:
+The full game has three or four rod-piece slots, chosen from:
 
+- Bait
+- Line
 - Hook
 - Sinker
 
-Do not add a large attachment system in the first version.
+The first version already has the hook and sinker. Add the others as later steps.
+
+Bait is a permanent unlock. It is never used up.
 
 The hook should influence what the player is more likely to catch.
 
@@ -180,9 +195,6 @@ Early sinker examples:
 - Lucky Weight Sinker  
   Slightly increases the chance of larger fish.
 
-- Baitkeeper Sinker  
-  Small chance not to consume bait.
-
 The first release should include no more than:
 
 - Three hooks
@@ -199,7 +211,7 @@ Every part must show:
 - Exact effect
 - Exact percentage
 - Unlock requirement
-- Tradeoff, if one exists
+- Tradeoff, if one exists. Builds should be about what the player values, not forced trade-offs
 - Whether the effect applies globally or only in a certain fishing zone
 
 Fish caught with a double-catch effect must still be placed into the cooler separately and count as separate fish slots.
@@ -395,7 +407,7 @@ Robux must not directly purchase:
 - Best-in-slot sinkers
 - Best-in-slot hooks
 
-Do not add player trading.
+Do not add player trading or an auction house. Trading limited rods is an undecided idea for much later.
 
 BOATS
 
@@ -434,7 +446,7 @@ Add one future item that rewards nearby players who fish together. Do not make c
 
 UI
 
-The UI must be clean, colorful, readable, and mobile-friendly.
+The UI must be clean, readable, mobile-friendly, and fit the darker mood.
 
 Always show:
 

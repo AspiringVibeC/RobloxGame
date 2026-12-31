@@ -1,3 +1,5 @@
+> Updated December 31, 2026 to match the [game direction](GameDirection/Details.md). If the two ever disagree, the game direction wins.
+
 FISHING INTERACTION
 
 Create a traditional cast-and-wait fishing system inspired by Minecraft fishing and Fisch.
@@ -101,7 +103,7 @@ The player may rotate the camera while waiting.
 
 The player may cancel the cast before the bite.
 
-Canceling before the bite must not consume bait, cooler space, or fishing attempts.
+Canceling before the bite must not cost cooler space or fishing attempts. Bait is permanent and is never used up.
 
 REMOVE THE SHAKE FEATURE
 
@@ -116,7 +118,7 @@ Do not include:
 - Click-and-hold reeling
 - Multiple reaction prompts
 
-The player must only react once after the bite.
+The player must only react once after the bite. Legendary and rarer fish may become an exception. See TARGET DIFFICULTY.
 
 ONE-INPUT CATCH MINIGAME
 
@@ -184,7 +186,7 @@ Good:
 Miss:
 
 - The indicator is outside the acceptable center zone.
-- The fish escapes, or the player receives a low-quality catch depending on the rod.
+- The fish escapes. The player loses that fish and nothing else.
 - Show a short readable failure effect.
 - Let the player cast again after a brief reset.
 
@@ -192,9 +194,11 @@ Normal fish should have a large center target.
 
 Rare fish should have a smaller center target.
 
-Mythological fish should have a more precise target, but it must remain learnable and fair.
+Legendary and rarer fish should be really hard, or move really fast, so the player can feel that something special is on the line. They must remain learnable and fair.
 
-Do not make rare fish require perfect reflexes.
+Fish below legendary must not require perfect reflexes.
+
+One press is the rule for normal fish. Whether the hardest fish take more than one press is still undecided, so ask before building it.
 
 TARGET DIFFICULTY
 

@@ -1,6 +1,6 @@
 # Game direction: detailed notes
 
-For anyone building the game, including future Claude sessions. The short version is [README.md](README.md). Based on the design discussion of December 31, 2026.
+For anyone building the game, including future Claude sessions. The short version is the [front page](../README.md) and the topic pages beside this file. Based on the design discussion of December 31, 2026.
 
 ## How to read this
 
@@ -10,7 +10,7 @@ For anyone building the game, including future Claude sessions. The short versio
 
 These systems are for later. The current work is the look of Starter Cove, as scenery only. This document does not ask anyone to start building gameplay.
 
-When a newer decision conflicts with this file, the newer one wins. Update both files together.
+When a newer decision conflicts with this file, the newer one wins. Update the matching topic page too.
 
 ## Purpose
 
@@ -42,6 +42,7 @@ When a newer decision conflicts with this file, the newer one wins. Update both 
 
 **Leaning**
 - Bigger boats and ships, eventually.
+- Islands from the world map concept art: Starter Cove, Highland Lake, Mangrove Lagoon, Driftwood Atoll and Foggy Reef. Only Starter Cove is being built.
 - A volcano area with lava fishing that needs specific gear.
 
 **Suggestion**
@@ -60,7 +61,7 @@ When a newer decision conflicts with this file, the newer one wins. Update both 
 **Suggestion**
 - Tease a legendary in steps without naming it: the float is dragged under, the music drops, the water darkens, a shadow passes, and the fish darts and fakes.
 - On an escape, show only a silhouette and "something huge got away."
-- Big fish take several presses, and each miss strains the line. *This conflicts with the current one-press rule. See "Conflicts" below.*
+- Big fish take several presses, and each miss strains the line. *Undecided. One press is still the rule for normal fish.*
 - Legendary fish act as bosses, each fighting differently.
 
 ## Builds
@@ -126,6 +127,7 @@ The latest structure, which replaces earlier versions:
 - Special boss bait.
 - Trading limited rods. The creator sees this as risky.
 - Crafting rods from rare things fished up.
+- Endgame stat rolls on gear, like Genshin artifacts.
 
 **Suggestion**
 - Money buys power and access: boats, upgrading a rod you love, crafting and enchant rerolls. The coolest things are earned.
@@ -157,18 +159,22 @@ The relic reward came before relics became the single character slot, so that ch
 8. How dark is it: moody and lonely, or is something down there?
 9. In a game with no enemies or death, what tests a build and gates new places?
 
-## Conflicts with the existing notes
+## The older notes
 
-The older notes and the current playable version have not been changed. Until the creator settles these, ask before building in any of these areas.
+The older notes were updated on December 31, 2026 to match this direction, at the creator's request. The game files were not changed, so the playable version still works the old way.
 
-| Topic | Existing notes or game | This direction |
+| Topic | What the notes say now | What the playable version still does |
 | --- | --- | --- |
-| Mood | [Brief.md](../Brief.md) asks for a "cozy, colorful tropical island" | Darker. [island/Brief.md](../island/Brief.md) already matches this |
-| Rod pieces | Brief.md limits the first version to a hook and a sinker | 3 or 4 pieces, including bait and possibly line. This could be a later step |
-| Bait | Brief.md has effects that save bait from being used up | Bait is never used up, so those effects have no purpose |
-| Hard catches | [OnePress.md](../OnePress.md) says rare fish must not need perfect reflexes | Legendaries should be really hard or fast. How hard is open |
-| Number of presses | OnePress.md allows exactly one press per catch. The separate [fishing prototype](../prototype/Brief.md) gives a second try after a miss | Several presses is only a suggestion, so one press stands for now |
-| Gambling | Brief.md rules it out | The suggested Gambler's rod may break that rule |
-| Level range | The playable version's unlocks stop at level 12 | The relic choice is around level 100, so progression needs a new plan |
-| Old-time setting | [rod/Brief.md](../rod/Brief.md) describes a dark graphite rod with a spinning reel | An older time. The starter rod may look too modern |
-| Trading | Brief.md says no player trading | Matches for now. Limited-rod trading is only a maybe |
+| Mood | Darker, in an older time ([Brief.md](../Brief.md)) | Brighter, more colorful island |
+| Rod pieces | 3 or 4 slots, added in steps | Hook and sinker only |
+| Bait | Permanent, never used up | No bait yet |
+| Hard catches | Legendaries are really hard or fast ([OnePress.md](../OnePress.md)) | Narrower target for rarer fish, one press |
+| Levels | Far more levels, with the relic choice around 100 | Unlocks stop at level 12 |
+
+Still to watch:
+
+- **Number of presses:** one press is the rule for normal fish. More presses for the hardest fish is undecided.
+- **Gambling:** Brief.md rules it out, so the suggested Gambler's rod may not fit.
+- **Starter rod:** its graphite and spinning-reel look may be too modern for the setting.
+- **Highland Lake and Crownwater Basin:** the concept map's Highland Lake looks a lot like the Crownwater Basin in Brief.md. They may be the same place. Ask before building either.
+- **Finished briefs:** those in `rod`, `cast`, `prototype` and `island` are records of past jobs, marked at the top.

@@ -1,3 +1,5 @@
+> This is the brief for a finished job, kept as a record. For new work, follow the [game direction](../GameDirection/Details.md). The game is set in an older time, so future rods should look less modern than this one.
+
 Create a Roblox Tool model for the Tidebound Isles fishing game.
 
 Use this concept art as the strict visual reference:
