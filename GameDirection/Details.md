@@ -50,6 +50,19 @@ When a newer decision conflicts with this file, the newer one wins. Update the m
 - "Something is down there": sea monsters and cursed fish, rather than only a lonely mood.
 - Each place has a condition that tests a build. Lava burns normal line, the deep needs weight, and fog hides the bite. The wrong build can still go, but it struggles.
 
+## UI look
+
+Pictures are in [Look.md](Look.md).
+
+**Decided**
+- The direction is "ink and deep water": pale thin lines and serif writing directly over the darkened world, no panels, one sea-green color for what matters right now. Aspiring expects to tweak the design, so treat the pictures as a reference, not a final layout.
+- Aspiring likes the catch bar's look, including its curve, and the rod build screen.
+
+**Not decided by the pictures**
+- The mini game's rules. The one-press hook in the picture came from the older prototype.
+- Piece names, stats and the number of slots, which are examples.
+- The relic shown as a sleeping creature that wakes at level 100 was Claude's idea. Aspiring likes the screen as a whole but has not confirmed that detail.
+
 ## Catching fish
 
 **Decided**

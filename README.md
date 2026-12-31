@@ -22,6 +22,7 @@ Click any page. Each one is short.
 | **[Fishing](GameDirection/Fishing.md)** | How catching fish should feel |
 | **[Equipment ideas](GameDirection/Equipment.md)** | Rods, pieces, enchants and the big endgame choice |
 | **[Island ideas](GameDirection/Islands.md)** | The ocean and the places you sail to |
+| **[How the UI looks](GameDirection/Look.md)** | Pictures of the style we're going for |
 | **[Ideas for later](GameDirection/LaterIdeas.md)** | The wish, potions, boss bait and other big ideas |
 | **[Still deciding](GameDirection/StillDeciding.md)** | Questions without an answer yet |
 
