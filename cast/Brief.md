@@ -1,3 +1,5 @@
+> This is the brief for a finished job, kept as a record. For new work, follow the [game direction](../GameDirection/Details.md).
+
 Fix and rebuild the Tidebound Isles fishing cast animation in Roblox Studio.
 
 Use both references:
